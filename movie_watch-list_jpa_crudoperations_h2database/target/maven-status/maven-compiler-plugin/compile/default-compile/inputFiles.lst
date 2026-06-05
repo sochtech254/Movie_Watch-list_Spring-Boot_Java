@@ -1,0 +1,6 @@
+/home/sochtech/Documents/Projects/SpringBoot-Projects/movie-watch-list/movie-watch-list-jpa-crudoperations-h2database/src/main/java/com/sochtech/movie_watch_list/MovieWatchListApplication.java
+/home/sochtech/Documents/Projects/SpringBoot-Projects/movie-watch-list/movie-watch-list-jpa-crudoperations-h2database/src/main/java/com/sochtech/movie_watch_list/movie/controller/MovieController.java
+/home/sochtech/Documents/Projects/SpringBoot-Projects/movie-watch-list/movie-watch-list-jpa-crudoperations-h2database/src/main/java/com/sochtech/movie_watch_list/movie/model/Movie.java
+/home/sochtech/Documents/Projects/SpringBoot-Projects/movie-watch-list/movie-watch-list-jpa-crudoperations-h2database/src/main/java/com/sochtech/movie_watch_list/movie/repository/MovieRepository.java
+/home/sochtech/Documents/Projects/SpringBoot-Projects/movie-watch-list/movie-watch-list-jpa-crudoperations-h2database/src/main/java/com/sochtech/movie_watch_list/movie/service/MovieService.java
+/home/sochtech/Documents/Projects/SpringBoot-Projects/movie-watch-list/movie-watch-list-jpa-crudoperations-h2database/src/main/java/com/sochtech/movie_watch_list/movie/service/impl/MovieServiceImpl.java

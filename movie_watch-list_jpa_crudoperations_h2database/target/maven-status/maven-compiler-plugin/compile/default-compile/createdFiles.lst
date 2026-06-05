@@ -1,0 +1,5 @@
+com/sochtech/movie_watch_list/movie/repository/MovieRepository.class
+com/sochtech/movie_watch_list/movie/model/Movie.class
+com/sochtech/movie_watch_list/movie/controller/MovieController.class
+com/sochtech/movie_watch_list/MovieWatchListApplication.class
+com/sochtech/movie_watch_list/movie/service/MovieService.class

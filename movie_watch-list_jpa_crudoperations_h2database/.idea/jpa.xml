@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="movie-watch-list" name="movie-watch-list" framework="JPA" ormUnit="movie-watch-list:movie-watch-list" defaultDataSourceId="bf0bae6c-2297-4199-941b-bb31061e3048" />
+    </persistence-units>
+  </component>
+</project>
